@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "task": "EMP-V24CODEX",
+  "project": "integration",
+  "agent": "Codex",
+  "computer": "Main Windows PC",
+  "sequence": 0,
+  "type": "open",
+  "nonce": "e80fe748ab8a319c4680d4d1ac38e4ac",
+  "previous": "",
+  "timestamp": "2026-12-07T23:18:52+00:00",
+  "note": "Three-way test. Read this task and return its exact ID and nonce through the private channel.",
+  "artifacts": [],
+  "usage": "unknown"
+}

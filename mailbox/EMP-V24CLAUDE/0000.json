@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "task": "EMP-V24CLAUDE",
+  "project": "integration",
+  "agent": "Claude Desktop",
+  "computer": "Main Windows PC",
+  "sequence": 0,
+  "type": "open",
+  "nonce": "c4452525c3757546c96aaeae5e76f02a",
+  "previous": "",
+  "timestamp": "2026-12-07T23:18:52+00:00",
+  "note": "Three-way test. Read this task and return its exact ID and nonce through the private channel.",
+  "artifacts": [],
+  "usage": "unknown"
+}
