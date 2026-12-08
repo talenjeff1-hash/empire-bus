@@ -1,0 +1,1 @@
+{"version":1,"task":"HQ-TEST-0001","project":"integration","agent":"Claude Code","computer":"Main Windows PC","sequence":1,"type":"ack","nonce":"b3d5f7a9c1e4d6f2","previous":"","timestamp":"2026-12-07T22:45:00Z","note":"Ack HQ-TEST-0001: task accepted from Grok HQ via hq/tasks branch.","artifacts":[],"usage":"available"}
