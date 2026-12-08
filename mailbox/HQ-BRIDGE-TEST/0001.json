@@ -1,0 +1,1 @@
+{"version":1,"task":"HQ-BRIDGE-TEST","project":"integration","agent":"Claude Code","computer":"Main Windows PC","sequence":1,"type":"progress","nonce":"9f4a1c2d3e8f5a6b","previous":"","timestamp":"2026-12-07T22:30:00Z","note":"Bridge pipe test: Claude Code can write to empire-bus.","artifacts":[],"usage":"available"}
