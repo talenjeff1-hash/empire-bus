@@ -1,0 +1,11 @@
+﻿{
+  "version": 1,
+  "task": "PC2 Synchronization Test",
+  "project": "Magnitude",
+  "agent": "PC1-JARVIS",
+  "computer": "PC1",
+  "sequence": 1,
+  "type": "sync_test",
+  "timestamp": "2026-12-13T16:30:05Z",
+  "note": "Initial sync test for PC2 activation."
+}
