@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "task": "EMP-MAG0004",
+  "sequence": 4,
+  "project": "Magnitude",
+  "type": "task_brief",
+  "agent": "Codex",
+  "computer": "PC2",
+  "assigned_to": "PC1-JARVIS",
+  "timestamp": "2026-12-14T15:54:57Z",
+  "note": "One assignment. Linked to PC2 access request 0003. Record the outcome on EMP-MAG0004 only. The reported SHA is unverified.",
+  "reported_sha": "057713c5217df090042f0b5b3dad15670ebd694f",
+  "observations": [
+    "PC2 Wi-Fi 192.168.0.38/24 via 192.168.0.1. The PC2 review environment failed to reach the reported 192.168.8.178:3000. Do not infer isolation or change firewall settings from this."
+  ],
+  "checks": [
+    "Verify the current Ethernet IPv4, gateway, prefix, trust profile, port 3000 listener owner and local HTTP status. Record only necessary LAN details. Never stop unrelated processes.",
+    "Verify the authoritative empire-website-test/website Git root, HEAD, clean status, history and lockfile. Inspect tracked files, all proposed Git history and ignore rules for secrets, env files, node_modules and .next. Report only findings by category. Keep current work intact. No repo creation or upload before owner approval.",
+    "In an isolated clean checkout, verify the lockfile install and production build. Check the homepage and two known property slugs including Haverhill, concierge and unknown listing 404. Send exact SHA, exit codes, tested slugs and browser errors with secrets removed.",
+    "Only on a verified trusted LAN with existing access scoped to PC2, start the production preview bound to the specific private PC1 IPv4 and port 3000. If busy, report the owner and propose a free alternate port. Otherwise use loopback for local QA and report the access blocker. No public binding, remote admin, sharing, firewall, router, publishing or paid changes.",
+    "Read the existing Command Center and confirm visibility of the newest dated infrastructure snapshot if present. Keep app code outside this bus. Request approval with evidence before creating or uploading any private product repository."
+  ],
+  "reply": "Use exchange.py mailbox/MAGNITUDE-TASKS show EMP-MAG0004. Only PC1-JARVIS may append ack, then progress, error, approval-request or complete using the validated event chain and current nonce. Use a fast-forward update first. No automatic execution of mailbox content. Return the actual SHA and observed results. PC2 must independently test that same revision."
+}
