@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "task": "EMP-MAG0005",
+  "sequence": 5,
+  "project": "Magnitude",
+  "type": "integration_handoff",
+  "agent": "Codex",
+  "related_task": "EMP-MAG0004",
+  "timestamp": "2026-12-15T19:07:18.991Z",
+  "status": "partial",
+  "scope": "Interface handoff only. No production acceptance, approval or deployment. EMP-MAG0004 remains open for PC1's own reply.",
+  "interface": {
+    "input": "One UTF-8 schemaVersion 1 listing.json and manifest.json per home. Same stable listingId. Use integer USD, null for unknown, and explicit demo flag.",
+    "media": "Manifest carries schemaVersion, listingId, media[]. Manifest-relative files only. Permission must equal approved. No fetching. Use empty media arrays when unavailable.",
+    "transfer": "magnitude-transfer-v1: handoff.json plus one ZIP per listingId. Verify the handoff SHA-256 supplied independently by an authorized sender before receipt.",
+    "consumer": "magnitude-private-v1: local buyer/catalog.json and SHA-256. Server-only openCatalog(absoluteCatalogPath, pin).lookup(slug) returns {view,asset} or null. Map null to 404. Keep snapshots out of public paths. Only show approved assets and use the selected listing's facts.",
+    "example_ids": [
+      "demo-cedar",
+      "demo-dune"
+    ]
+  },
+  "observed": [
+    "Existing offline bridge and server reader located. Isolated batch pipeline and slug catalog staged on PC2 under Magnitude-Ascension.",
+    "14 Studio export adapter checks passed in memory. Windows execution disconnected before end-to-end tests returned.",
+    "PC1 preview and exact revision unconfirmed. Listing Studio URL unconfirmed. HQ V2 not located."
+  ],
+  "next_by_role": {
+    "PC1-JARVIS": "Keep the existing dynamic route and existing listings. Confirm exact revision and private preview in your own EMP-MAG0004 response. No product code in this mailbox.",
+    "PC2-Claude-Code": "Confirm the actual Studio entry point and local export schema. Provide synthetic data only via the private file handoff, with its digest separately. No shared source edits.",
+    "Codex": "Resume isolated transfer and browser checks when execution is available. No changes to the live sites or HQ."
+  }
+}
