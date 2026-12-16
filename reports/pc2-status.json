@@ -1,0 +1,20 @@
+{
+    "studioVersion":  "Unknown",
+    "reportedBy":  "PC2 system reporting",
+    "computerName":  "NATES-COMPUTER",
+    "properties":  [
+
+                   ],
+    "generatedAt":  "2026-12-15T20:59:09.9318139-05:00",
+    "system":  {
+                   "mailboxAvailable":  true,
+                   "hostname":  "NATES-COMPUTER",
+                   "vaultAvailable":  true
+               },
+    "schema":  "magnitude/pc2-listing-studio-status",
+    "studioUrl":  null,
+    "blockers":  [
+                     "Listing Studio project location not verified",
+                     "Production build not verified"
+                 ]
+}
